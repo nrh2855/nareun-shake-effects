@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local secrets and machine-specific state
+.env
+.env.*
+*.pem
+*.p12
+secrets.*
+AGENTS.md
+CLAUDE.md
+.serena/
+.codex/
+build/
+dist/

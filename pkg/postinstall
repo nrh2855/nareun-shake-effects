@@ -1,0 +1,117 @@
+#!/bin/zsh
+set -eu
+
+console_user=$(/usr/bin/stat -f '%Su' /dev/console)
+if [[ -z "$console_user" || "$console_user" == "root" || "$console_user" == "loginwindow" ]]; then
+	print -u2 "로그인한 macOS 사용자를 확인할 수 없습니다."
+	exit 1
+fi
+
+user_home=$(/usr/bin/dscl . -read "/Users/$console_user" NFSHomeDirectory | /usr/bin/awk '{print $2}')
+effect_source_dir="/Library/Application Support/Nareun Shake/Nareun Shake.localized"
+title_source_dir="/Library/Application Support/Nareun Shake/Nareun Text.localized"
+effect_target_dir="$user_home/Movies/Motion Templates.localized/Effects.localized/Nareun Shake.localized"
+title_target_dir="$user_home/Movies/Motion Templates.localized/Titles.localized/Nareun Text.localized"
+
+expected_effects=(
+	'Wave/Wave.moef'
+	'Underwater Wobble/Underwater Wobble.moef'
+	'Circular Ripple/Circular Ripple.moef'
+	'Wave Stop Motion/Wave Stop Motion.moef'
+	'Circular Ripple Stop Motion/Circular Ripple Stop Motion.moef'
+	'Natural Shake/Natural Shake.moef'
+	'Rotation Shake/Rotation Shake.moef'
+	'Earthquake/Earthquake.moef'
+	'Text Boil Stop Motion/Text Boil Stop Motion.moef'
+	'Impact Punch/Impact Punch.moef'
+	'Elastic Wobble/Elastic Wobble.moef'
+	'Glitch Slice/Glitch Slice.moef'
+	'Echo Trail/Echo Trail.moef'
+	'Blur Reveal/Blur Reveal.moef'
+	'Print Jitter/Print Jitter.moef'
+)
+expected_titles=('Character Pop/Character Pop.moti')
+
+for relative_path in "${expected_effects[@]}"; do
+	if [[ ! -f "$effect_source_dir/$relative_path" ]]; then
+		print -u2 "설치 패키지에 필수 효과가 없습니다: $relative_path"
+		exit 1
+	fi
+done
+for relative_path in "${expected_titles[@]}"; do
+	if [[ ! -f "$title_source_dir/$relative_path" ]]; then
+		print -u2 "설치 패키지에 필수 타이틀이 없습니다: $relative_path"
+		exit 1
+	fi
+done
+
+cleanup_product_copies() {
+	local target_dir="$1"
+	shift
+	local effect_name candidate candidate_name
+	local -a effect_names=("$@")
+
+	[[ -d "$target_dir" && ! -L "$target_dir" ]] || return 0
+	for candidate in "$target_dir"/*(N); do
+		[[ -d "$candidate" && ! -L "$candidate" ]] || continue
+		candidate_name="${candidate:t}"
+		for effect_name in "${effect_names[@]}"; do
+			if [[ "$candidate_name" =~ "^${effect_name} copy( [0-9]+)?$" ]]; then
+				/bin/rm -rf -- "$candidate"
+				break
+			fi
+		done
+	done
+}
+
+cleanup_effect_target() {
+	local target_dir="$1"
+	shift
+	local -a effect_names=("$@")
+
+	[[ -d "$target_dir" && ! -L "$target_dir" ]] || return 0
+	local legacy_path="$target_dir/Stop Motion"
+	if [[ -d "$legacy_path" && ! -L "$legacy_path" ]]; then
+		/bin/rm -rf -- "$legacy_path"
+	fi
+	cleanup_product_copies "$target_dir" "${effect_names[@]}"
+}
+
+/bin/mkdir -p "${effect_target_dir:h}" "${title_target_dir:h}"
+# Remove only known obsolete/test copies inside this product's own category.
+# Unknown custom folders are preserved.
+if [[ -d "$effect_target_dir" ]]; then
+	cleanup_effect_target "$effect_target_dir" Wave 'Underwater Wobble' 'Circular Ripple' 'Wave Stop Motion' \
+		'Circular Ripple Stop Motion' 'Natural Shake' 'Rotation Shake' Earthquake \
+		'Text Boil Stop Motion' 'Impact Punch' 'Elastic Wobble' 'Glitch Slice' \
+		'Echo Trail' 'Blur Reveal' 'Print Jitter'
+fi
+if [[ -d "$title_target_dir" ]]; then
+	cleanup_product_copies "$title_target_dir" 'Character Pop'
+fi
+
+/usr/bin/ditto "$effect_source_dir" "$effect_target_dir"
+/usr/bin/ditto "$title_source_dir" "$title_target_dir"
+for directory in "$effect_source_dir" "$title_source_dir" "$effect_target_dir" "$title_target_dir"; do
+	/usr/bin/find "$directory" -type f -name '._*' -delete
+done
+
+missing=()
+for relative_path in "${expected_effects[@]}"; do
+	if [[ ! -f "$effect_target_dir/$relative_path" ]] || ! /usr/bin/cmp -s "$effect_source_dir/$relative_path" "$effect_target_dir/$relative_path"; then
+		missing+=("$relative_path")
+	fi
+done
+for relative_path in "${expected_titles[@]}"; do
+	if [[ ! -f "$title_target_dir/$relative_path" ]] || ! /usr/bin/cmp -s "$title_source_dir/$relative_path" "$title_target_dir/$relative_path"; then
+		missing+=("$relative_path")
+	fi
+done
+if (( ${#missing[@]} > 0 )); then
+	print -u2 "설치 확인 실패:"
+	print -u2 -l -- $missing
+	exit 1
+fi
+
+/usr/sbin/chown -R "$console_user:$(/usr/bin/id -gn "$console_user")" "$effect_target_dir" "$title_target_dir"
+print "Nareun Shake 효과 ${#expected_effects[@]}종과 Nareun Text 타이틀 ${#expected_titles[@]}종을 설치했습니다."

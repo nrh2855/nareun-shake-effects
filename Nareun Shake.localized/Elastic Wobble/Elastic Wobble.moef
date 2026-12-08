@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ozxmlscene>
+<ozml version="5.13">
+	<displayversion>5.6.3.1</displayversion>
+	<factory id="1" uuid="402246385249454b90e08b2ee1b6bf06">
+		<description>Rig</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="2" uuid="46c844a813d311d8a438000a95af9f7e">
+		<description>Channel</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="3" uuid="65cb4dc9d4504fa281921f5f751fba06">
+		<description>Widget</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="4" uuid="66fc0d6af6a911d6a7a7000393670732">
+		<description>Image</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="5" uuid="7d468273c013498e9806a0d7bc32fddf">
+		<description>Project</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="6" uuid="dbca752470fd11d7980100039389b702">
+		<description>Channel</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="7" uuid="dd0036f96c9e4bfdadb82f71fbf5c9d8">
+		<description>Rig Behavior</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="8" uuid="deca4859b16011d7a12d0003936f6f92">
+		<description>ProPlugin Filter</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="9" uuid="e35c74f01d5042f6b468eb530169bfb7">
+		<description>Widget</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="10" uuid="fdc1944b229111d7b1c300039389b702">
+		<description>Channel</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<factory id="11" uuid="7fff3ca035ca4a4cbb38c70b0103158f">
+		<description>Overshoot</description>
+		<manufacturer>Apple</manufacturer>
+		<version>1</version>
+	</factory>
+	<template>
+		<flags>1</flags>
+	</template>
+	<build />
+	<description />
+	<scene>
+		<sceneSettings>
+			<width>1920</width>
+			<height>1080</height>
+			<duration>8992</duration>
+			<shouldOverrideFCDuration>0</shouldOverrideFCDuration>
+			<frameRate>30</frameRate>
+			<NTSC>1</NTSC>
+			<pixelAspectRatio>1</pixelAspectRatio>
+			<workingGamut>0</workingGamut>
+			<viewGamut>-1</viewGamut>
+			<optimizeForDisplay>0</optimizeForDisplay>
+			<backgroundColor red="0" green="0" blue="0" alpha="1" />
+			<audioChannels>2</audioChannels>
+			<audioBitsPerSample>32</audioBitsPerSample>
+			<fieldRenderingMode>0</fieldRenderingMode>
+			<motionBlurSamples>8</motionBlurSamples>
+			<motionBlurDuration>1</motionBlurDuration>
+			<sharpScaling>0</sharpScaling>
+			<startTimecode>0</startTimecode>
+			<presetPath />
+			<backgroundMode>0</backgroundMode>
+			<reflectionRecursionLimit>2</reflectionRecursionLimit>
+			<glyphOSCMode>0</glyphOSCMode>
+			<animateFlag>0</animateFlag>
+			<parameterColorSpaceID>3</parameterColorSpaceID>
+			<savePreviewMovie>0</savePreviewMovie>
+			<Object3DEnvironments>100</Object3DEnvironments>
+			<DRTSupport>1</DRTSupport>
+			<onHDRDisplay>0</onHDRDisplay>
+		</sceneSettings>
+		<publishSettings>
+			<version>2</version>
+			<target object="890101" channel="./2/100" name="Strength" />
+			<target object="890201" channel="./2/100" name="Speed" />
+			<target object="890301" channel="./2/100" name="Bounce" />
+		</publishSettings>
+		<currentFrame>1060387328 7680000 1 0</currentFrame>
+		<currentObject>10586</currentObject>
+		<activeLayer>10588</activeLayer>
+		<timeRange offset="0 1 1 0" duration="2304253952 7680000 1 0" />
+		<playRange offset="0 1 1 0" duration="2304253952 7680000 1 0" />
+		<flags>1</flags>
+		<audioTracks>0</audioTracks>
+		<timemarkerset>
+			<timemarker>
+				<inpoint>2302203904 7680000 1 0</inpoint>
+				<color>1</color>
+				<type>7</type>
+			</timemarker>
+			<timemarker>
+				<inpoint>2303741440 7680000 1 0</inpoint>
+				<color>1</color>
+				<type>8</type>
+			</timemarker>
+		</timemarkerset>
+		<guideset />
+		<curvesets selected="1" />
+		<scenenode name="Project" id="10586" factoryID="5" version="5">
+			<scenenode name="Widget" id="10587" factoryID="3" version="5">
+				<snapshot>1</snapshot>
+				<snapshot>2</snapshot>
+				<flags>0</flags>
+				<timing in="0 1 1 0" out="-4004 120000 1 0" offset="0 1 1 0" />
+				<foldFlags>0</foldFlags>
+				<baseFlags>524304</baseFlags>
+				<parameter name="Properties" id="1" flags="8589938704" />
+				<parameter name="Object" id="2" flags="8589938704">
+					<parameter name="Options" id="103" flags="8589938688" />
+					<parameter name="Hidden" id="102" flags="8589934608" default="0" value="1" />
+					<parameter name="Snapshots" id="101" flags="8589938706">
+						<parameter name="16:9" id="1" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="1.7777777777777777" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+						<parameter name="4:3" id="2" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="1.3333333333333333" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+					</parameter>
+					<parameter name="Widget" id="100" flags="8589934608" default="1.7777777777777777" value="1.7777777777777777" />
+				</parameter>
+			</scenenode>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="-4004 120000 1 0" offset="0 1 1 0" />
+			<foldFlags>0</foldFlags>
+			<baseFlags>268435473</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704" />
+			<parameter name="Object" id="2" flags="8589938705" />
+		</scenenode>
+		<scenenode name="Rig" id="890100" factoryID="1" version="5">
+			<scenenode name="Elastic Strength" id="890101" factoryID="9" version="5">
+				<affecting>3</affecting>
+				<snapshot>1</snapshot>
+				<snapshot>2</snapshot>
+				<flags>0</flags>
+				<timing in="0 1 1 0" out="-4004 120000 1 0" offset="0 1 1 0" />
+				<foldFlags>0</foldFlags>
+				<baseFlags>524304</baseFlags>
+				<parameter name="Properties" id="1" flags="8589938704" />
+				<parameter name="Object" id="2" flags="8589938704">
+					<parameter name="Options" id="103" flags="8589938688">
+						<parameter name="Range Minimum" id="104" flags="8606711824" default="0" value="0" />
+						<parameter name="Range Maximum" id="105" flags="8606711824" default="100" value="100" />
+					</parameter>
+					<parameter name="Hidden" id="102" flags="8606711824" default="0" value="0" />
+					<parameter name="Snapshots" id="101" flags="8589938706">
+						<parameter name="Snapshots" id="1" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="0" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+						<parameter name="Snapshots" id="2" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="1" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+					</parameter>
+					<parameter name="Strength" id="100" flags="8606712080" default="0" value="0.45" />
+				</parameter>
+			</scenenode>
+			<flags>0</flags>
+			<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704" />
+			<parameter name="Object" id="2" flags="8589938704" />
+		</scenenode>
+		<scenenode name="Rig" id="890200" factoryID="1" version="5">
+			<scenenode name="Elastic Speed" id="890201" factoryID="9" version="5">
+				<affecting>3</affecting>
+				<snapshot>1</snapshot>
+				<snapshot>2</snapshot>
+				<flags>0</flags>
+				<timing in="0 1 1 0" out="-4004 120000 1 0" offset="0 1 1 0" />
+				<foldFlags>0</foldFlags>
+				<baseFlags>524304</baseFlags>
+				<parameter name="Properties" id="1" flags="8589938704" />
+				<parameter name="Object" id="2" flags="8589938704">
+					<parameter name="Options" id="103" flags="8589938688">
+						<parameter name="Range Minimum" id="104" flags="8606711824" default="0" value="0" />
+						<parameter name="Range Maximum" id="105" flags="8606711824" default="100" value="100" />
+					</parameter>
+					<parameter name="Hidden" id="102" flags="8606711824" default="0" value="0" />
+					<parameter name="Snapshots" id="101" flags="8589938706">
+						<parameter name="Snapshots" id="1" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="0" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+						<parameter name="Snapshots" id="2" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="1" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+					</parameter>
+					<parameter name="Strength" id="100" flags="8606712080" default="0" value="0.45" />
+				</parameter>
+			</scenenode>
+			<flags>0</flags>
+			<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704" />
+			<parameter name="Object" id="2" flags="8589938704" />
+		</scenenode>
+		<scenenode name="Rig" id="890300" factoryID="1" version="5">
+			<scenenode name="Elastic Bounce" id="890301" factoryID="9" version="5">
+				<affecting>3</affecting>
+				<snapshot>1</snapshot>
+				<snapshot>2</snapshot>
+				<flags>0</flags>
+				<timing in="0 1 1 0" out="-4004 120000 1 0" offset="0 1 1 0" />
+				<foldFlags>0</foldFlags>
+				<baseFlags>524304</baseFlags>
+				<parameter name="Properties" id="1" flags="8589938704" />
+				<parameter name="Object" id="2" flags="8589938704">
+					<parameter name="Options" id="103" flags="8589938688">
+						<parameter name="Range Minimum" id="104" flags="8606711824" default="0" value="0" />
+						<parameter name="Range Maximum" id="105" flags="8606711824" default="100" value="100" />
+					</parameter>
+					<parameter name="Hidden" id="102" flags="8606711824" default="0" value="0" />
+					<parameter name="Snapshots" id="101" flags="8589938706">
+						<parameter name="Snapshots" id="1" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="0" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+						<parameter name="Snapshots" id="2" flags="8589938704">
+							<parameter name="Value" id="1" flags="8589934608" default="0" value="1" />
+							<parameter name="Interpolation" id="2" flags="8590000144" default="1" value="1" />
+						</parameter>
+					</parameter>
+					<parameter name="Strength" id="100" flags="8606712080" default="0" value="0.55" />
+				</parameter>
+			</scenenode>
+			<flags>0</flags>
+			<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704" />
+			<parameter name="Object" id="2" flags="8589938704" />
+		</scenenode>
+		<layer name="Group" id="10588">
+			<scenenode name="Effect Source" id="987113247" factoryID="4" version="5">
+				<validTracks>1</validTracks>
+				<aspectRatio>1</aspectRatio>
+				<flags>0</flags>
+				<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+				<foldFlags>16384</foldFlags>
+				<baseFlags>524304</baseFlags>
+				<parameter name="Properties" id="1" flags="8589938704">
+					<parameter name="Cinematic" id="344" flags="8589938706">
+						<foldFlags>131076</foldFlags>
+						<parameter name="Depth of Field" id="346" flags="8589934608" default="1.3999999999999999" value="2" />
+						<parameter name="Focus Point" id="348" flags="8589938706">
+							<foldFlags>15</foldFlags>
+						</parameter>
+					</parameter>
+					<parameter name="Lighting" id="230" flags="8589938706">
+						<foldFlags>15</foldFlags>
+					</parameter>
+					<parameter name="Shadows" id="234" flags="8589938706">
+						<foldFlags>15</foldFlags>
+					</parameter>
+					<parameter name="Reflection" id="223" flags="8589971474">
+						<foldFlags>131087</foldFlags>
+					</parameter>
+					<parameter name="Color" id="243" flags="8589938688">
+						<parameter name="Conversion Version" id="245" flags="8589934610" default="1" value="2" />
+						<parameter name="Conversion Type" id="247" flags="8590032912" default="2" value="2" />
+					</parameter>
+					<parameter name="Media" id="324" flags="8589938704">
+						<foldFlags>4</foldFlags>
+						<parameter name="Source Media" id="300" flags="12901744656" default="987113246" value="987113246" />
+						<parameter name="Source Media" id="325" flags="8590000146" />
+					</parameter>
+					<parameter name="Page Number" id="301" flags="8589934610" default="1" value="1" />
+					<parameter name="Retime Value" id="304" flags="8590066066">
+						<curve type="1" default="1" value="1" round="0" retimingExtrapolation="1">
+							<numberOfKeypoints>2</numberOfKeypoints>
+							<keypoint interpolation="1" flags="0">
+								<time>0 7680000 1 0</time>
+								<value>1</value>
+							</keypoint>
+							<keypoint interpolation="1" flags="0">
+								<time>2304253952 7680000 1 0</time>
+								<value>8993</value>
+							</keypoint>
+						</curve>
+					</parameter>
+					<parameter name="Retime Value Cache" id="319" flags="8590065810">
+						<curve type="1" default="1" value="1">
+							<numberOfKeypoints>2</numberOfKeypoints>
+							<keypoint interpolation="1" flags="128">
+								<time>0 7680000 1 0</time>
+								<value>1</value>
+							</keypoint>
+							<keypoint interpolation="1" flags="128">
+								<time>2304253952 7680000 1 0</time>
+								<value>8993</value>
+							</keypoint>
+						</curve>
+					</parameter>
+					<parameter name="Duration Cache" id="320" flags="8589934610" default="0" value="8992" />
+				</parameter>
+				<parameter name="Object" id="2" flags="8589938704">
+					<parameter name="Drop Zone" id="311" flags="8589934738" default="0" value="1" />
+					<parameter name="Type" id="321" flags="8590000146" default="0" value="3" />
+					<parameter name="Pan" id="326" flags="77309415442">
+						<foldFlags>15</foldFlags>
+					</parameter>
+					<parameter name="Scale" id="327" flags="77309415442">
+						<foldFlags>15</foldFlags>
+					</parameter>
+					<parameter name="Fill Opaque" id="328" flags="8589934608" default="0" value="0" />
+					<parameter name="Fill Color" id="329" flags="8589938704">
+						<foldFlags>15</foldFlags>
+					</parameter>
+					<parameter name="Clear" id="315" flags="8606777360" default="0" value="0" />
+					<parameter name="Width" id="313" flags="8589934610" default="1" value="1920" />
+					<parameter name="Height" id="314" flags="8589934610" default="1" value="1080" />
+				</parameter>
+				<behavior name="Elastic X" id="890001" factoryID="11">
+					<channelBehavior affectingFactory="66fc0d6af6a911d6a7a7000393670732" affectingChannel="./1/100/105/1" sliderRange="4" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934608</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77326254098" default="0" value="987113247" />
+					<parameter name="Start Value" id="202" flags="8606711824" default="0" value="0.22" />
+					<parameter name="Ramp Duration" id="205" flags="8606711824" default="0.35" value="0.48" />
+					<parameter name="Acceleration" id="204" flags="8606711824" default="0" value="1.1" />
+				</behavior>
+				<behavior name="Elastic Y" id="890002" factoryID="11">
+					<channelBehavior affectingFactory="66fc0d6af6a911d6a7a7000393670732" affectingChannel="./1/100/105/2" sliderRange="4" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934608</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77326254098" default="0" value="987113247" />
+					<parameter name="Start Value" id="202" flags="8606711824" default="0" value="-0.16" />
+					<parameter name="Ramp Duration" id="205" flags="8606711824" default="0.35" value="0.48" />
+					<parameter name="Acceleration" id="204" flags="8606711824" default="0" value="1.1" />
+				</behavior>
+				<behavior name="Elastic Strength Mapping 1" id="890111" factoryID="7">
+					<channelBehavior affectingFactory="7fff3ca035ca4a4cbb38c70b0103158f" affectingChannel="./202" sliderRange="4" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934610</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77309476882" default="0" value="890001" />
+					<parameter name="Widget" id="200" flags="77309476880" default="0" value="890101" />
+					<parameter name="Snapshots" id="202" flags="8590004242">
+						<flags>8590004242</flags>
+						<parameter name="Start Value" id="1" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="0.22" value="0">
+								<min>0</min>
+								<max>0.35</max>
+							</curve>
+						</parameter>
+						<parameter name="Start Value" id="2" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="0.22" value="0.35">
+								<min>0</min>
+								<max>0.35</max>
+							</curve>
+						</parameter>
+					</parameter>
+				</behavior>
+				<behavior name="Elastic Strength Mapping 2" id="890112" factoryID="7">
+					<channelBehavior affectingFactory="7fff3ca035ca4a4cbb38c70b0103158f" affectingChannel="./202" sliderRange="4" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934610</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77309476882" default="0" value="890002" />
+					<parameter name="Widget" id="200" flags="77309476880" default="0" value="890101" />
+					<parameter name="Snapshots" id="202" flags="8590004242">
+						<flags>8590004242</flags>
+						<parameter name="Start Value" id="1" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="-0.16" value="0">
+								<min>-0.28</min>
+								<max>0</max>
+							</curve>
+						</parameter>
+						<parameter name="Start Value" id="2" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="-0.16" value="-0.28">
+								<min>-0.28</min>
+								<max>0</max>
+							</curve>
+						</parameter>
+					</parameter>
+				</behavior>
+				<behavior name="Elastic Speed Mapping 1" id="890211" factoryID="7">
+					<channelBehavior affectingFactory="7fff3ca035ca4a4cbb38c70b0103158f" affectingChannel="./205" sliderRange="2" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934610</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77309476882" default="0" value="890001" />
+					<parameter name="Widget" id="200" flags="77309476880" default="0" value="890201" />
+					<parameter name="Snapshots" id="202" flags="8590004242">
+						<flags>8590004242</flags>
+						<parameter name="Ramp Duration" id="1" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="0.48" value="0.8">
+								<min>0.14</min>
+								<max>0.8</max>
+							</curve>
+						</parameter>
+						<parameter name="Ramp Duration" id="2" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="0.48" value="0.14">
+								<min>0.14</min>
+								<max>0.8</max>
+							</curve>
+						</parameter>
+					</parameter>
+				</behavior>
+				<behavior name="Elastic Speed Mapping 2" id="890212" factoryID="7">
+					<channelBehavior affectingFactory="7fff3ca035ca4a4cbb38c70b0103158f" affectingChannel="./205" sliderRange="2" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934610</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77309476882" default="0" value="890002" />
+					<parameter name="Widget" id="200" flags="77309476880" default="0" value="890201" />
+					<parameter name="Snapshots" id="202" flags="8590004242">
+						<flags>8590004242</flags>
+						<parameter name="Ramp Duration" id="1" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="0.48" value="0.8">
+								<min>0.14</min>
+								<max>0.8</max>
+							</curve>
+						</parameter>
+						<parameter name="Ramp Duration" id="2" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="0.48" value="0.14">
+								<min>0.14</min>
+								<max>0.8</max>
+							</curve>
+						</parameter>
+					</parameter>
+				</behavior>
+				<behavior name="Elastic Bounce Mapping 1" id="890311" factoryID="7">
+					<channelBehavior affectingFactory="7fff3ca035ca4a4cbb38c70b0103158f" affectingChannel="./204" sliderRange="4" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934610</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77309476882" default="0" value="890001" />
+					<parameter name="Widget" id="200" flags="77309476880" default="0" value="890301" />
+					<parameter name="Snapshots" id="202" flags="8590004242">
+						<flags>8590004242</flags>
+						<parameter name="Acceleration" id="1" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="1.1" value="0">
+								<min>0</min>
+								<max>2</max>
+							</curve>
+						</parameter>
+						<parameter name="Acceleration" id="2" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="1.1" value="2">
+								<min>0</min>
+								<max>2</max>
+							</curve>
+						</parameter>
+					</parameter>
+				</behavior>
+				<behavior name="Elastic Bounce Mapping 2" id="890312" factoryID="7">
+					<channelBehavior affectingFactory="7fff3ca035ca4a4cbb38c70b0103158f" affectingChannel="./204" sliderRange="4" />
+					<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+					<baseFlags>8589934610</baseFlags>
+					<parameter name="Affecting Object (Hidden)" id="199" flags="77309476882" default="0" value="890002" />
+					<parameter name="Widget" id="200" flags="77309476880" default="0" value="890301" />
+					<parameter name="Snapshots" id="202" flags="8590004242">
+						<flags>8590004242</flags>
+						<parameter name="Acceleration" id="1" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="1.1" value="0">
+								<min>0</min>
+								<max>2</max>
+							</curve>
+						</parameter>
+						<parameter name="Acceleration" id="2" factoryID="10">
+							<flags>8606711824</flags>
+							<curve type="1" default="1.1" value="2">
+								<min>0</min>
+								<max>2</max>
+							</curve>
+						</parameter>
+					</parameter>
+				</behavior>
+			</scenenode>
+			<aspectRatio>1</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 7680000 1 0" out="2303997696 7680000 1 0" offset="0 7680000 1 0" />
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Lighting" id="230" flags="8589938706">
+					<foldFlags>15</foldFlags>
+				</parameter>
+				<parameter name="Shadows" id="234" flags="8589938706">
+					<foldFlags>15</foldFlags>
+				</parameter>
+				<parameter name="Reflection" id="223" flags="8589971474">
+					<foldFlags>131087</foldFlags>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Fixed Width" id="302" flags="8606711828" default="1920" value="1920" />
+				<parameter name="Fixed Height" id="303" flags="8606711828" default="1080" value="1080" />
+				<parameter name="Flatten" id="311" flags="8589934610" default="0" value="0" />
+				<parameter name="Layer Order" id="305" flags="8589934610" default="0" value="0" />
+				<parameter name="Aperture Width" id="312" flags="12884901906" default="1920" value="1920" />
+				<parameter name="Aperture Height" id="313" flags="12884901906" default="1080" value="1080" />
+				<parameter name="New Fixed Res Behavior" id="315" flags="8594194480" default="1" value="0" />
+			</parameter>
+		</layer>
+		<footage name="Media Layer" id="10591">
+			<clip name="Drop Zone" id="987113246">
+				<pathURL>Drop Zone.tiff</pathURL>
+				<missingWidth>1200</missingWidth>
+				<missingHeight>1200</missingHeight>
+				<missingDuration>0.033333333333333333</missingDuration>
+				<creationDuration>26043</creationDuration>
+				<mediaID />
+				<flags>0</flags>
+				<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0" />
+				<foldFlags>0</foldFlags>
+				<baseFlags>524304</baseFlags>
+				<parameter name="Properties" id="1" flags="8589938704" />
+				<parameter name="Object" id="2" flags="8589938704">
+					<parameter name="Pixel Aspect Ratio" id="104" flags="12884901888" default="1" value="1" />
+					<parameter name="Frame Rate" id="107" flags="8589934592" default="0" value="30" />
+					<parameter name="Fixed Width" id="114" flags="12884901888" default="600" value="600" />
+					<parameter name="Fixed Height" id="115" flags="12884901888" default="600" value="600" />
+					<parameter name="Use Background Color" id="116" flags="8589934594" default="0" value="0" />
+					<parameter name="Background Color" id="117" flags="8589971458">
+						<foldFlags>15</foldFlags>
+						<parameter name="Red" id="1" flags="8589967376" default="1" value="1" />
+						<parameter name="Green" id="2" flags="8589967376" default="1" value="1" />
+						<parameter name="Blue" id="3" flags="8589967376" default="1" value="1" />
+					</parameter>
+					<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1" />
+				</parameter>
+			</clip>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0" />
+			<foldFlags>0</foldFlags>
+			<baseFlags>524368</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704" />
+			<parameter name="Object" id="2" flags="8589938704" />
+		</footage>
+	</scene>
+</ozml>
